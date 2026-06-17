@@ -1,0 +1,2 @@
+# poorani
+learning AI
